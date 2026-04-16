@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.10.6",
+    "@clerk/nextjs": "^6.39.2",
     "@prisma/client": "^6.3.0",
     "@tanstack/react-query": "^4.36.1",
     "@trpc/client": "^10.45.2",
